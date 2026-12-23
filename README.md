@@ -2,7 +2,7 @@
 
 A wireless Bluetooth Low Energy gamepad built on a breadboard with an ESP32-WROOM-32.
 
-![Gamepad on breadboard](images/gamepad.png)
+![Gamepad on breadboard](gamepad.png)
 
 ## Features
 - 13 buttons: face, shoulder, Start, Select, PS and two stick clicks
@@ -35,8 +35,8 @@ Buttons connect to GND. GPIO 34 has no internal pull-up, so L3 needs an external
 4. Pair the device over Bluetooth.
 
 ## Testing
-![Mobile app test](images/test-mobile.png)
-![Browser test](images/test-web.png)
+![Mobile app test](test-mobile.png)
+![Browser test](test-web.png)
 
 ## Team
 Sujay R. Thakar and Darshit Mithaiwala
